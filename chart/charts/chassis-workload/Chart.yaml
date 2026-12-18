@@ -1,0 +1,5 @@
+apiVersion: v2
+name: chassis-workload
+type: library
+version: 0.2.1
+description: CHASSIS shared synthetic workload rendering

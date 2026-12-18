@@ -1,0 +1,12 @@
+{
+  "version": "0.2.1",
+  "sha256": {
+    "vendor/sdk/chassis_runtime.py": "8d31cae15dde3b7667f8b62aa0118af30fb118406bc5911a60c68b41d1ea1195",
+    "vendor/sdk/module.schema.json": "eb849828f6acf70b28d5ac7dac4477c29c19e8b76e65568621876e49c79f5dad",
+    "chart/charts/chassis-workload/.helmignore": "84643fa3fb8804e9eb1740dfd9b8792f6fa216604752074e76971bc971c6fbe3",
+    "chart/charts/chassis-workload/Chart.yaml": "af70f1f5ebf52b77751527e219cac4bdc02c233213572c8d2e2647740b15aa9b",
+    "chart/charts/chassis-workload/templates/_workloads.tpl": "abb541f374593c8d007ae826eb0d9f0aec6d1b5f42126aa0aa944c72649c4dd7",
+    "demo/server.py": "1c739d0a8d12dc24298d68117580928dcb300edc80c3800fc8ffa0e525d1d9ee",
+    "demo/Containerfile": "0773b0ad5005c7a2d933e0265e974335b982e02fd543bcbd97ee24f8a21621b0"
+  }
+}

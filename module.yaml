@@ -1,0 +1,78 @@
+apiVersion: chassis/v1
+name: compact
+version: 0.1.0
+description: Loan application and document processing (synthetic demo only)
+dependencies:
+- database
+- objects
+- identity
+- messaging
+- secrets
+- metrics
+workloads:
+- name: application-intake
+  kind: Deployment
+  site: central
+  replicas: 1
+  image: chassis-demo:0.1.0
+  placement:
+    nodeSelector:
+      chassis.io/pool: general
+    tolerations: []
+  resources:
+    requests:
+      cpu: 100m
+      memory: 64Mi
+    limits:
+      cpu: 500m
+      memory: 128Mi
+  scaling:
+    enabled: false
+    min: 1
+    max: 3
+    cpuPercent: 70
+  resiliency:
+    spread: false
+    minAvailable: 0
+    terminationSeconds: 30
+  requirements:
+    os: linux
+    architectures:
+    - amd64
+    - arm64
+    libraries:
+    - Python standard library (demo only)
+    tools: []
+- name: document-worker
+  kind: Deployment
+  site: central
+  replicas: 1
+  image: chassis-demo:0.1.0
+  placement:
+    nodeSelector:
+      chassis.io/pool: general
+    tolerations: []
+  resources:
+    requests:
+      cpu: 100m
+      memory: 64Mi
+    limits:
+      cpu: 500m
+      memory: 128Mi
+  scaling:
+    enabled: false
+    min: 1
+    max: 3
+    cpuPercent: 70
+  resiliency:
+    spread: false
+    minAvailable: 0
+    terminationSeconds: 30
+  requirements:
+    os: linux
+    architectures:
+    - amd64
+    - arm64
+    libraries:
+    - Python standard library (demo only)
+    tools: []

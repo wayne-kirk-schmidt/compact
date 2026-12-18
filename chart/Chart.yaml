@@ -1,0 +1,6 @@
+apiVersion: v2
+name: compact
+version: 0.1.0
+dependencies:
+  - name: chassis-workload
+    version: 0.2.1
